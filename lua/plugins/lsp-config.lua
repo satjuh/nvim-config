@@ -208,7 +208,11 @@ return {
       helm_ls = {},
       rust_analyzer = {},
       regal = {},
-      typos_lsp = {},
+      typos_lsp = {
+        init_options = {
+          config = vim.fn.expand '~/.config/nvim/typos.toml',
+        },
+      },
       -- golangci_lint_ls = {},
       gopls = {},
       -- tsserver = {},

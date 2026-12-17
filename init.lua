@@ -210,6 +210,7 @@ require('lazy').setup({
   require 'plugins.neogen',
   require 'plugins.nvim_tree',
   require 'plugins.telescope',
+  require 'plugins.zellij',
   require 'plugins.tmux',
   require 'plugins.todo-comments',
   require 'plugins.arborist',
